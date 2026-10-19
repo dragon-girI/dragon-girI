@@ -27,6 +27,6 @@ $${\color{#8a8a8a}n,}$$ $${\color{#8a8a8a}l,}$$ $${\color{#8a8a8a}p,}$$ $${\colo
 <div align="right"> ㅤ </div>
 <div align="right"> ㅤ </div>
 <p align="right">
-ㅤ <a href= "https://set.atabook.org"> ata</a> ㅤ $${\color{#8a8a8a}✧}$$ㅤ <a href= "https://pronouns.cc/@ahri">prns</a> ㅤ ㅤㅤㅤ </br>
+ㅤ <a href= "https://ahri.atabook.org"> ata</a> ㅤ $${\color{#8a8a8a}✧}$$ㅤ <a href= "https://pronouns.cc/@ahri">prns</a> ㅤ ㅤㅤㅤ </br>
  <a href= "https://rentry.co/cmeo">rentry</a> ㅤ $${\color{#8a8a8a}✦}$$ ㅤ <a href= "https://mangadex.org/title/714405b4-2963-4930-b4cc-a8bea590d30e/tobi-to-ryuuko">credit</a> ㅤ ㅤㅤ
 </p>
