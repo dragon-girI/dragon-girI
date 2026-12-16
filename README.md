@@ -3,7 +3,7 @@
 <div align="right"> ㅤ </div>
 <p align="right">
 ryuuko $${\color{#8a8a8a}or}$$ ryu ㅤ $${\color{#8a8a8a}♡}$$ $${\color{#8a8a8a}she}$$ ㅤㅤㅤ </br>
-17.yo ㅤ 08/26 ㅤ $${\color{#8a8a8a}+}$$ $${\color{#8a8a8a}her}$$ ㅤ ㅤㅤ </br>
+non ㅤtyping ㅤ $${\color{#8a8a8a}+}$$ $${\color{#8a8a8a}her}$$ ㅤ ㅤㅤ </br>
 ㅤ </br>
 $${\color{#8a8a8a}n,}$$ $${\color{#8a8a8a}l,}$$ $${\color{#8a8a8a}p,}$$ $${\color{#8a8a8a}s,}$$ $${\color{#8a8a8a}a,}$$ $${\color{#8a8a8a}c,}$$ $${\color{#8a8a8a}h,}$$ $${\color{#8a8a8a}l}$$ ㅤ ㅤㅤ </br>
 ㅤ
